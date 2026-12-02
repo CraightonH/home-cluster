@@ -25,7 +25,7 @@ spec:
     image:
       registry: codeberg.org
       repository: k8s-gateway/k8s_gateway
-      tag: "1.8.4@sha256:5fc84f1e29644779971692419c5c4f80453ee43b6d523eff3e0b1ed1cd194793"
+      tag: "1.12.0@sha256:e2c17003893183fed4b8e77767ca23f7088284104d1118e6529dc8e664268a1f"
     domain: "${SECRET_DOMAIN}"
     ttl: 1
     service:

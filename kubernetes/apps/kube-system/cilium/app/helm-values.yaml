@@ -1,5 +1,7 @@
 ---
 autoDirectNodeRoutes: true
+# Preserve 1.19 datapath compatibility during the staged 1.20 upgrade.
+upgradeCompatibility: "1.19"
 bpf:
   masquerade: false # Required for Talos `.machine.features.hostDNS.forwardKubeDNSToHost`
 cgroup:

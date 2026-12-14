@@ -18,6 +18,9 @@ spec:
       retries: 3
   upgrade:
     cleanupOnFail: true
+    # The Helm DaemonSet waiter requires every desired pod to be Ready. One
+    # node is offline, so Cilium upgrades are manually verified after reconcile.
+    disableWait: true
     timeout: 15m
     remediation:
       retries: 3

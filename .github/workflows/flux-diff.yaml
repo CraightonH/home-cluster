@@ -46,6 +46,7 @@ jobs:
             --limit-bytes 10000
             --all-namespaces
             --sources "home-kubernetes"
+            ${{ matrix.resources == 'helmrelease' && '--kube-version 1.34.3' || '' }}
             --output-file diff.patch
 
       - name: Generate Diff

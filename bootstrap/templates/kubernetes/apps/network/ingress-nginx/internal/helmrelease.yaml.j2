@@ -24,6 +24,10 @@ spec:
   values:
     fullnameOverride: ingress-nginx-internal
     controller:
+      # Recreate the controller endpoint so Cilium can refresh ownership after
+      # the dataplane upgrade. This is a one-time rollout trigger.
+      podAnnotations:
+        kubectl.kubernetes.io/restartedAt: "2026-12-14T16:00:00Z"
       service:
         annotations:
           io.cilium/lb-ipam-ips: "#{ bootstrap_cloudflare.ingress_vip }#"

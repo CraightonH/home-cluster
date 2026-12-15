@@ -29,3 +29,8 @@ spec:
           - k8s.${SECRET_DOMAIN}
         tls:
           enabled: true
+    # Recreate the web endpoint so Cilium can refresh ownership after the
+    # dataplane upgrade. This is a one-time rollout trigger.
+    web:
+      annotations:
+        kubectl.kubernetes.io/restartedAt: "2026-12-14T16:00:00Z"
